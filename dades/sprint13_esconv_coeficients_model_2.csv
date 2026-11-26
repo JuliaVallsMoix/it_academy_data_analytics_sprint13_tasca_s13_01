@@ -1,0 +1,6 @@
+variable,coeficient,interval_inferior,interval_superior,p_valor
+const,-2.5583,-2.9671,-2.1494,0.0
+malestar_inicial,0.593,0.5375,0.6484,0.0
+empatia,0.1308,0.0465,0.215,0.0024
+rellevancia,0.1101,0.0192,0.2009,0.0176
+valoracio_mitjana,0.2416,0.1557,0.3274,0.0
